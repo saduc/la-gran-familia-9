@@ -1,0 +1,270 @@
+.quien-menu {
+  background-color: #fff8e1;
+  border-radius: 15px;
+  padding: 2rem;
+  max-width: 850px;
+  margin: 3rem auto;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.modos-quien {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+
+.modo-card {
+  background: #ffe082;
+  border-radius: 12px;
+  padding: 1.5rem;
+  width: 250px;
+  cursor: pointer;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  transition: transform 0.3s, background 0.3s;
+}
+.modo-card:hover {
+  transform: scale(1.05);
+  background: #ffca28;
+}
+
+input[type="text"] {
+  padding: 0.6rem;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  margin: 0.5rem;
+}
+
+button {
+  background-color: #ffb300;
+  border: none;
+  padding: 0.6rem 1rem;
+  border-radius: 8px;
+  cursor: pointer;
+  margin: 0.3rem;
+}
+button:hover {
+  background-color: #ffa000;
+}
+
+.historial {
+  background: #fff3e0;
+  border-radius: 10px;
+  padding: 1rem;
+  margin-top: 1rem;
+  text-align: left;
+  max-height: 200px;
+  overflow-y: auto;
+}
+.reto-doble {
+  background: #fff8e1;
+  border-radius: 15px;
+  padding: 2rem;
+  max-width: 750px;
+  margin: 3rem auto;
+  text-align: center;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.contenedor-jugadores {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  margin: 1.5rem 0;
+}
+
+.jugador-card {
+  background: #fff3e0;
+  border: 3px solid transparent;
+  border-radius: 12px;
+  padding: 1rem;
+  width: 180px;
+  text-align: center;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  transition: all 0.3s ease;
+}
+
+.jugador-card img {
+  width: 150px;
+  height: 150px;
+  border-radius: 10px;
+  object-fit: cover;
+  margin-bottom: 0.5rem;
+}
+
+.jugador-card.activo {
+  border-color: #ffb300;
+  transform: scale(1.05);
+}
+.reto-pistas-contenedor {
+  text-align: center;
+  background-color: #fff8e1;
+  padding: 2rem;
+  border-radius: 12px;
+  margin: 2rem auto;
+  max-width: 700px;
+  border: 2px solid #ffcc80;
+  box-shadow: 0 0 8px rgba(0, 0, 0, 0.1);
+}
+
+.opciones-jugadores {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.opcion-jugador {
+  cursor: pointer;
+  background: #ffe0b2;
+  border-radius: 10px;
+  padding: 0.5rem;
+  transition: transform 0.2s;
+  width: 130px;
+}
+
+.opcion-jugador:hover {
+  transform: scale(1.05);
+  background: #ffcc80;
+}
+
+.opcion-jugador img {
+  width: 100px;
+  height: 100px;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+.mensaje {
+  font-weight: bold;
+  margin-top: 1rem;
+}
+.preguntas-contenedor {
+  text-align: center;
+  background: linear-gradient(135deg, #fff8e1, #ffecb3);
+  padding: 2rem;
+  border-radius: 15px;
+  max-width: 850px;
+  margin: 2rem auto;
+  border: 3px solid #ffd54f;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.15);
+}
+
+.preguntas-contenedor h2 {
+  color: #e65100;
+  margin-bottom: 1rem;
+  font-weight: bold;
+}
+
+.preguntas-botones {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.6rem;
+  margin-bottom: 1.5rem;
+}
+
+.btn-pregunta {
+  background-color: #ffb300;
+  border: none;
+  border-radius: 8px;
+  padding: 0.5rem 0.9rem;
+  cursor: pointer;
+  font-weight: bold;
+  transition: all 0.2s;
+}
+
+.btn-pregunta:hover {
+  background-color: #ffa000;
+  transform: scale(1.05);
+}
+
+.pregunta-activa {
+  font-style: italic;
+  margin-top: 1rem;
+}
+
+.resultado {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #4e342e;
+  margin-top: 0.5rem;
+}
+
+.adivinar {
+  margin-top: 1.5rem;
+}
+
+.input-nombre {
+  padding: 0.5rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  width: 200px;
+  margin-right: 0.5rem;
+}
+
+.btn-adivinar {
+  background-color: #ffca28;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.btn-adivinar:hover {
+  background-color: #ffc107;
+}
+
+.btn-volver {
+  margin-top: 2rem;
+  background-color: #81d4fa;
+  border: none;
+  padding: 0.7rem 1.2rem;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+}
+.doble-contenedor {
+  text-align: center;
+  padding: 2rem;
+  background-color: #fff8e1;
+  border-radius: 10px;
+  max-width: 850px;
+  margin: 2rem auto;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.turnos {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 1rem;
+}
+
+.turnos button {
+  background-color: #81d4fa;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.turnos button:hover {
+  background-color: #4fc3f7;
+}
+
+.pista-actual {
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+}
+
+.mensaje {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #333;
+}

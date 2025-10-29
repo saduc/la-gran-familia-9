@@ -1,0 +1,45 @@
+.desafios-contenedor {
+  text-align: center;
+  padding: 20px;
+}
+
+.desafios-menu button {
+  margin: 8px;
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+/* Reflejos */
+.reflejos-contenedor {
+  text-align: center;
+  padding: 20px;
+}
+
+.circulo {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  margin: 25px auto;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+/* Calculo */
+.calculo-contenedor {
+  text-align: center;
+  padding: 20px;
+}
+
+.calculo-contenedor input {
+  width: 80px;
+  padding: 5px;
+  margin: 10px;
+  text-align: center;
+}
+
+/* Familiar */
+.familiar-contenedor {
+  text-align: center;
+  padding: 20px;
+}

@@ -1,0 +1,53 @@
+.perfil-contenedor {
+  background-color: #fff8e1;
+  padding: 2rem;
+  border: 3px solid #ffcc80;
+  border-radius: 15px;
+  max-width: 600px;
+  margin: 3rem auto;
+  text-align: center;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.perfil-nombre input {
+  padding: 0.6rem;
+  font-size: 1rem;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  width: 60%;
+  margin-right: 0.5rem;
+}
+
+.perfil-nombre button {
+  background-color: #ffcc80;
+  border: none;
+  padding: 0.6rem 1.2rem;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.perfil-nombre button:hover {
+  background-color: #ffb74d;
+}
+
+.perfil-color {
+  margin: 1.5rem 0;
+}
+
+.perfil-puntos {
+  margin-top: 2rem;
+}
+
+.perfil-botones button {
+  margin-top: 1.5rem;
+  background-color: #ffd180;
+  border: none;
+  padding: 0.8rem 1.5rem;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.perfil-botones button:hover {
+  background-color: #ffb74d;
+}

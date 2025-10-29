@@ -1,0 +1,73 @@
+/* --- Contenedor principal del modo Cartas --- */
+.cartas-familiares {
+  text-align: center;
+  padding: 20px;
+  animation: fadeIn 0.4s ease;
+}
+
+/* Submenú de juegos */
+.cartas-familiares .cartas-menu {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-width: 300px;
+  margin: 20px auto;
+}
+
+.cartas-familiares .cartas-menu button {
+  background-color: #ffcc70;
+  border: none;
+  padding: 12px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background-color 0.3s;
+}
+
+.cartas-familiares .cartas-menu button:hover {
+  background-color: #ffb347;
+}
+
+/* --- Juegos individuales --- */
+.juego-cartas {
+  text-align: center;
+  padding: 20px;
+  animation: fadeIn 0.4s ease;
+}
+
+.juego-cartas .mesa {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin: 20px 0;
+  flex-wrap: wrap;
+}
+
+.juego-cartas .carta {
+  font-size: 2rem;
+  border: 2px solid #333;
+  border-radius: 10px;
+  width: 80px;
+  height: 100px;
+  display: grid;
+  place-items: center;
+  background-color: white;
+}
+
+/* --- Botones de acción dentro del modo Cartas --- */
+.cartas-familiares .volver,
+.juego-cartas .volver {
+  margin-top: 20px;
+  background-color: #ffaf60;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+/* --- Animación --- */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}

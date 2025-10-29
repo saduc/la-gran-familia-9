@@ -1,0 +1,100 @@
+.quiz-contenedor {
+  text-align: center;
+  padding: 20px;
+  max-width: 700px;
+  margin: 40px auto;
+  background: #fff7e6;
+  border-radius: 15px;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+  animation: fadeIn 0.4s ease-in-out;
+}
+
+.foto-jugador-quiz {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  border: 4px solid #ffcc80;
+  object-fit: cover;
+  margin: 10px auto 20px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.25);
+}
+
+.ruleta {
+  font-size: 1.1rem;
+  margin: 10px auto 20px;
+  padding: 10px 16px;
+  border-radius: 10px;
+  background: #ffe7c7;
+  display: inline-block;
+}
+
+.girando {
+  animation: spin 0.7s linear infinite;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg) scale(1); }
+  100% { transform: rotate(360deg) scale(1.02); }
+}
+
+.girar-btn,
+.finalizar-btn {
+  background-color: #ffa726;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 10px;
+  cursor: pointer;
+  margin: 8px;
+  transition: 0.2s;
+}
+
+.girar-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.opciones {
+  margin: 16px 0;
+}
+
+.opciones button {
+  margin: 8px;
+  padding: 10px 20px;
+  background: #ffcc80;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+.opciones button:hover {
+  background: #ffb74d;
+  transform: scale(1.05);
+}
+
+.marcador {
+  margin-top: 6px;
+  font-weight: bold;
+}
+
+.feedback.ok {
+  color: #2e7d32;
+  font-weight: 600;
+}
+.feedback.bad {
+  color: #c62828;
+  font-weight: 600;
+}
+
+.acciones button {
+  margin: 6px;
+}
+
+.resultado {
+  margin-top: 16px;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-8px); }
+  to   { opacity: 1; transform: translateY(0); }
+}

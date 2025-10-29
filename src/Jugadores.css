@@ -1,0 +1,248 @@
+/* === CONTENEDOR PRINCIPAL === */
+.jugadores-contenedor {
+  background-color: #fff8e1;
+  padding: 0;
+  border-radius: 15px;
+  max-width: 1000px;
+  margin: 2rem auto;
+  text-align: center;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+
+  display: flex;
+  flex-direction: column;
+  height: 90vh;
+  overflow: hidden;
+}
+
+/* === FORMULARIO FIJO === */
+.form-nuevo {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  padding: 1rem;
+  background: #ffe7c7;
+  border-bottom: 2px solid #ccc;
+
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.form-nuevo input {
+  padding: 0.5rem;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+/* === BOTONES === */
+button {
+  background-color: #ffcc80;
+  border: none;
+  padding: 0.6rem 1.2rem;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+button:hover {
+  background-color: #ffb74d;
+}
+
+/* === LISTA DE JUGADORES === */
+.lista-jugadores {
+  flex: 1 1 auto;
+  overflow-y: auto;
+  padding: 1.5rem;
+
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1.8rem;
+  justify-items: center;
+}
+
+/* === CARTAS DE JUGADOR === */
+.jugador-card-foto {
+  width: 200px;
+  height: 250px;
+  border: 3px solid;
+  border-radius: 15px;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  box-shadow: 0 5px 12px rgba(0, 0, 0, 0.2);
+  overflow: hidden;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  cursor: pointer;
+}
+
+.jugador-card-foto:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.25);
+}
+
+.overlay {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  background: rgba(255, 255, 255, 0.85);
+  padding: 0.6rem 0;
+  border-top: 2px solid rgba(0, 0, 0, 0.1);
+}
+
+.overlay h3 {
+  margin: 0;
+  font-weight: bold;
+  font-size: 1rem;
+}
+
+.apodo {
+  font-size: 0.85rem;
+  font-style: italic;
+  margin-top: 0.2rem;
+  color: #555;
+}
+
+/* === PERFIL INDIVIDUAL === */
+.perfil-contenedor {
+  display: flex;
+  flex-direction: row;
+  gap: 2rem;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 2rem;
+  background: #fff8e1;
+  border-radius: 15px;
+  max-width: 1000px;
+  margin: 2rem auto;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+}
+
+.perfil-izquierdo {
+  flex: 1;
+  padding: 1.5rem;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: inset 0 0 10px rgba(0, 0, 0, 0.05);
+}
+
+.perfil-derecho {
+  flex: 1;
+  background: #fffdf5;
+  padding: 1.5rem;
+  border-radius: 12px;
+  box-shadow: inset 0 0 8px rgba(0, 0, 0, 0.08);
+}
+
+.foto-jugador-grande {
+  width: 200px;
+  height: 200px;
+  border-radius: 15px;
+  object-fit: cover;
+  border: 5px solid white;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+  margin-bottom: 1rem;
+}
+
+/* === TABLA DE ESTADÍSTICAS === */
+.tabla-estadisticas {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 1.5rem;
+}
+
+.tabla-estadisticas th,
+.tabla-estadisticas td {
+  border-bottom: 1px solid #ddd;
+  padding: 0.5rem;
+  text-align: center;
+}
+
+.tabla-estadisticas th {
+  background-color: #ffe7c7;
+  font-weight: bold;
+}
+
+/* === LOGROS === */
+.logros-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.logro {
+  background: #fff3e0;
+  padding: 0.5rem;
+  border-radius: 8px;
+  border: 1px solid #ffcc80;
+  font-size: 0.9rem;
+}
+
+/* === MISIONES === */
+.misiones-lista {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  text-align: left;
+}
+
+.misiones-lista li {
+  margin-bottom: 0.4rem;
+  font-size: 0.9rem;
+}
+
+/* === BOTONES PERFIL === */
+.botones-izquierdo {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-top: 1rem;
+}
+
+.btn-eliminar {
+  background-color: #ff8a80;
+}
+
+.btn-eliminar:hover {
+  background-color: #ff5252;
+}
+
+.btn-volver {
+  background-color: #81d4
+}
+/* === FOTO + RANGO === */
+.foto-y-rango {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.5rem;
+  margin-bottom: 1rem;
+  flex-wrap: wrap;
+}
+
+.contenedor-foto {
+  position: relative;
+}
+
+.img-medalla {
+  width: 90px;
+  height: 90px;
+  object-fit: contain;
+  filter: drop-shadow(0 0 6px rgba(255, 215, 0, 0.6));
+  animation: pulseMedalla 2s infinite ease-in-out;
+}
+
+.nombre-rango {
+  text-align: center;
+  font-weight: bold;
+  font-size: 1rem;
+  color: #333;
+  margin-top: 0.3rem;
+}
+
+@keyframes pulseMedalla {
+  0% { transform: scale(1); opacity: 0.95; }
+  50% { transform: scale(1.05); opacity: 1; }
+  100% { transform: scale(1); opacity: 0.95; }
+}
